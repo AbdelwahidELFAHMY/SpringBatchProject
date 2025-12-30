@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spectators>
+    <spectatorEntry>
+        <spectatorId>SPX20251</spectatorId>
+        <matchId>MCH17</matchId>
+        <entryTime>2025-07-16T20:00:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-55241-AGD</ticketNumber>
+        <age>38</age>
+        <nationality>Maroc</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>Est</tribune>
+            <bloc>A</bloc>
+            <rang>1</rang>
+            <siege>5</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20252</spectatorId>
+        <matchId>MCH17</matchId>
+        <entryTime>2025-07-16T20:05:00</entryTime>
+        <gate>Gate B1</gate>
+        <ticketNumber>TK-55242-AGD</ticketNumber>
+        <age>45</age>
+        <nationality>Nigeria</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>Ouest</tribune>
+            <bloc>B</bloc>
+            <rang>6</rang>
+            <siege>14</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20245</spectatorId>
+        <matchId>MCH17</matchId>
+        <entryTime>2025-07-16T20:10:00</entryTime>
+        <gate>Gate A3</gate>
+        <ticketNumber>TK-55243-AGD</ticketNumber>
+        <age>34</age>
+        <nationality>Maroc</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>Est</tribune>
+            <bloc>C</bloc>
+            <rang>4</rang>
+            <siege>12</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20253</spectatorId>
+        <matchId>MCH18</matchId>
+        <entryTime>2025-07-18T19:30:00</entryTime>
+        <gate>Gate C1</gate>
+        <ticketNumber>TK-55244-AGD</ticketNumber>
+        <age>26</age>
+        <nationality>Cameroun</nationality>
+        <ticketType>Premium</ticketType>
+        <seatLocation>
+            <tribune>Nord</tribune>
+            <bloc>D</bloc>
+            <rang>3</rang>
+            <siege>9</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20245</spectatorId>
+        <matchId>MCH18</matchId>
+        <entryTime>2025-07-18T19:35:00</entryTime>
+        <gate>Gate A3</gate>
+        <ticketNumber>TK-55245-AGD</ticketNumber>
+        <age>34</age>
+        <nationality>Maroc</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>Est</tribune>
+            <bloc>C</bloc>
+            <rang>4</rang>
+            <siege>12</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20254</spectatorId>
+        <matchId>MCH18</matchId>
+        <entryTime>2025-07-18T19:40:00</entryTime>
+        <gate>Gate B2</gate>
+        <ticketNumber>TK-55246-AGD</ticketNumber>
+        <age>32</age>
+        <nationality>Ghana</nationality>
+        <ticketType>Standard</ticketType>
+        <seatLocation>
+            <tribune>Sud</tribune>
+            <bloc>E</bloc>
+            <rang>7</rang>
+            <siege>22</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20245</spectatorId>
+        <matchId>MCH19</matchId>
+        <entryTime>2025-07-20T21:00:00</entryTime>
+        <gate>Gate A3</gate>
+        <ticketNumber>TK-55247-AGD</ticketNumber>
+        <age>34</age>
+        <nationality>Maroc</nationality>
+        <ticketType>VIP</ticketType>
+        <seatLocation>
+            <tribune>Est</tribune>
+            <bloc>C</bloc>
+            <rang>4</rang>
+            <siege>12</siege>
+        </seatLocation>
+    </spectatorEntry>
+
+    <spectatorEntry>
+        <spectatorId>SPX20255</spectatorId>
+        <matchId>MCH19</matchId>
+        <entryTime>2025-07-20T21:05:00</entryTime>
+        <gate>Gate A1</gate>
+        <ticketNumber>TK-55248-AGD</ticketNumber>
+        <age>29</age>
+        <nationality>Côte d'Ivoire</nationality>
+        <ticketType>Premium</ticketType>
+        <seatLocation>
+            <tribune>Ouest</tribune>
+            <bloc>F</bloc>
+            <rang>2</rang>
+            <siege>11</siege>
+        </seatLocation>
+    </spectatorEntry>
+</spectators>
