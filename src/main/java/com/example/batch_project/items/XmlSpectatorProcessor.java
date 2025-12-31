@@ -17,7 +17,7 @@ public class XmlSpectatorProcessor
 
     @Override
     public ProcessedSpectatorData process(@NonNull XmlSpectatorDTO item) {
-        JsonSpectatorDTO dto = SpectatorMapper.fromXml(item);
+        JsonSpectatorDTO dto = SpectatorMapper.jsonToXml(item);
         return spectatorProcessor.process(dto);
     }
 }

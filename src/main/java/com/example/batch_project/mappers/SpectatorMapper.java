@@ -5,7 +5,7 @@ import com.example.batch_project.dto.XmlSpectatorDTO;
 
 public class SpectatorMapper {
 
-    public static JsonSpectatorDTO fromXml(XmlSpectatorDTO xml) {
+    public static JsonSpectatorDTO jsonToXml(XmlSpectatorDTO xml) {
         JsonSpectatorDTO dto = new JsonSpectatorDTO();
 
         dto.setSpectatorId(xml.getSpectatorId());

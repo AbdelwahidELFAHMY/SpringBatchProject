@@ -32,7 +32,7 @@ public class Entry {
     @Column(name = "gate", nullable = false, length = 50)
     private String gate;
 
-    @Column(name = "ticket_number", unique = true, nullable = false, length = 100)
+    @Column(name = "ticket_number", nullable = false, length = 100)
     private String ticketNumber;
 
     @Column(name = "ticket_type", nullable = false, length = 50)

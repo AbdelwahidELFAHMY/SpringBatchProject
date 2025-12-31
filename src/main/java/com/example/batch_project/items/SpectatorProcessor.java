@@ -105,7 +105,6 @@ public class SpectatorProcessor implements ItemProcessor<JsonSpectatorDTO, Proce
             statistic.setLastMatchDate(entryTime);
         }
 
-        statistic.calculateBehavioralCategory();
         return statistic;
     }
 

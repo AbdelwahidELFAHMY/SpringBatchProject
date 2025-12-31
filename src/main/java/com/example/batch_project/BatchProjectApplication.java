@@ -1,40 +1,32 @@
 package com.example.batch_project;
 
 import org.springframework.batch.core.*;
-import org.springframework.batch.core.configuration.annotation.EnableBatchProcessing;
 import org.springframework.batch.core.launch.JobLauncher;
-import org.springframework.boot.CommandLineRunner;
+import org.springframework.batch.core.repository.JobExecutionAlreadyRunningException;
+import org.springframework.batch.core.repository.JobInstanceAlreadyCompleteException;
+import org.springframework.batch.core.repository.JobRestartException;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-import org.springframework.context.annotation.Bean;
+import org.springframework.context.ConfigurableApplicationContext;
 
-import java.time.LocalDateTime;
 
 @SpringBootApplication
-@EnableBatchProcessing
 public class BatchProjectApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(BatchProjectApplication.class, args);
+	public static void main(String[] args) throws JobInstanceAlreadyCompleteException, JobExecutionAlreadyRunningException, JobParametersInvalidException, JobRestartException {
+		ConfigurableApplicationContext context = SpringApplication.run(BatchProjectApplication.class, args);
+
+		// Récupère les beans
+		JobLauncher jobLauncher = context.getBean(JobLauncher.class);
+		Job job = context.getBean("spectatorJob", Job.class);
+
+		// Paramètres uniques
+		JobParameters params = new JobParametersBuilder()
+				.addLong("time", System.currentTimeMillis())
+				.toJobParameters();
+
+		// Lancer le batch
+		jobLauncher.run(job, params);
 	}
-	@Bean
-	public CommandLineRunner runSpectatorJob(JobLauncher jobLauncher, Job spectatorJob) {
-		return args -> {
-			try {
-				// Création de paramètres uniques pour chaque exécution
-				JobParameters jobParameters = new JobParametersBuilder()
-						.addString("jobName", "spectatorJob")
-						.addString("runDate", LocalDateTime.now().toString())
-						.toJobParameters();
 
-				// Lancement du job
-				JobExecution execution = jobLauncher.run(spectatorJob, jobParameters);
-
-
-
-			} catch (Exception e) {
-				throw e;
-			}
-		};
-	}
 }
